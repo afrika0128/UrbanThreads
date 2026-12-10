@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Threads | Shop</title>
+</head>
+<body>
+    <main class="container">
+        <h1>All Streetwear</h1>
+
+        <div class="filter-bar">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Hoodies">Hoodies</button>
+        <button class="filter-btn" data-category="T-shirts">T-shirts</button>
+        <button class="filter-btn" data-category="Sneakers">Sneakers</button>
+        <button class="filter-btn" data-category="Accessories">Accessories</button>
+        </div>
+
+        <div id="products-grid" class="products-grid">
+        <!-- Products load dynamically from Firestore here -->
+        </div>
+    </main>
+
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/shop.js"></script>
+</body>
+</html>

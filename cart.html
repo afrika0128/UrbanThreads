@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Threads | Cart</title>
+</head>
+<body>
+    <main class="container">
+        <h1>Shopping Cart</h1>
+
+        <div class="cart-layout">
+            <div id="cart-items" class="cart-items">
+                <!-- Cart items load dynamically here -->
+            </div>
+
+            <aside class="cart-summary">
+                <h2>Order Summary</h2>
+                <p>Total Items: <span id="summary-count">0</span></p>
+                <p class="total-price">Total: $<span id="summary-total">0.00</span></p>
+                <button id="checkout-btn" class="btn-primary">Checkout</button>
+            </aside>
+        </div>
+    </main>
+
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/cart.js"></script>  
+</body>
+</html>

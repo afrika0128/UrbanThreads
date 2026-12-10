@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Threads | Home</title>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">URBAN THREADS</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html" id="nav-cart-link">Cart (<span id="cart-count">0</span>)</a>
+            <span id="user-display" class="user-email"></span>
+            <a href="login.html" id="nav-login-btn" class="btn-outline">Log In</a>
+            <button id="nav-logout-btn" class="btn-outline" style="display: none;">Log Out</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Own The Thread, Own The Streets</h1>
+            <p>Minimalist cuts, heavyweight fabrics, built for the streets.</p>
+            <a href="shop.html" class="btn-primary">Shop Collection</a>
+        </section>
+
+        <section class="categories">
+            <h2>Shop by Category</h2>
+            <div class="category-grid">
+                <a href="shop.html?category=Hoodies" class="category-card">Hoodies</a>
+                <a href="shop.html?category=T-shirts" class="category-card">T-shirts</a>
+                <a href="shop.html?category=Sneakers" class="category-card">Sneakers</a>
+                <a href="shop.html?category=Accessories" class="category-card">Accessories</a>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>
